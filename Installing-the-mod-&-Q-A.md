@@ -17,16 +17,19 @@ R4 : You're maybe using another mod that also replaces ChatCommands.as, and so m
 
 R5 : moarCommands may not be designed to run on your current build. Ask AsuMagic, Fernegulus or other experienced modders on forum or on IRC to get support.
 
+***
 
 Q : Anyone can use commands!?
 
 R1 : moarCommands does not support seclevs yet. Please wait for a further version!
 
+***
 
 Q : Should I write my commands to work with moarCommands?
 
 R1 : If you don't mind about rewriting the half of your code, definitively. At this point, it will be more about adding features to the library than hardly modifying it. Else, wait for a further version.
 
+***
 
 Q : Should I write my various mods to work with moarCommands?
 
