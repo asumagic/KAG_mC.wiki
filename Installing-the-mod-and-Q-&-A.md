@@ -1,7 +1,11 @@
 Steps to install moarCommands are pretty basic. Follow this :
+
 1. Download the mod as a zip.
+
 2. Extract it in your /Mods/ folder.
+
 3. Open the mods.cfg file. Create a new line and write on "moarCommands".
+
 4. Run your party/server!
 
 ### Q/A
