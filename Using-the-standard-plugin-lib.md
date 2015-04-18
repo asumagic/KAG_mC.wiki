@@ -36,6 +36,11 @@ Shows up a help menu.
 #### commands
 Will print all the available commands into the chat.
 
+## Documentation
+
+#### doc
+Will print out the documentation of the specified command. Syntax : !doc [command]. _(!doc killme)_. It usually isn't really complete and will be worked on. Requesting a doc of a unavailable command or a command that didn't register one will return an error.
+
 ## Spawning
 A plugin allowing you to spawn blobs.  
 It replaces the deprecated ![blobname] and also allows you doing some useful stuff.
@@ -87,3 +92,15 @@ Brush pictures allows you to make your own brushes following a pattern. There ar
 
 #### btile
 Chooses a tile to use with the brush. Get a list of tiles using !blockhelp. Syntax : !btile [tile]. _(!btile ground)_
+
+#### btileblob
+Chooses a tile blob to use with the brush. It does not obviously require to be a tile blob (for example, boulders will work, but you will get a warning) in order to work.
+
+## Api demos
+This is a developer-oriented plugin showing up some possibilities of the mC API.
+
+#### demomsg
+Demo of msg classes operator overloading, accepting various data types.
+
+#### demoargs
+Prints the arguments you've put with this command call.
