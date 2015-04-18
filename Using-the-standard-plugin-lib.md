@@ -38,8 +38,8 @@ Will print all the available commands into the chat.
 
 ## Documentation
 
-#### doc
-Will print out the documentation of the specified command. Syntax : !doc [command]. _(!doc killme)_. It usually isn't really complete and will be worked on. Requesting a doc of a unavailable command or a command that didn't register one will return an error.
+#### man
+Will print out the documentation of the specified command. Syntax : !man [command]. _(!man killme)_. It usually isn't really complete and will be worked on. Requesting a doc of a unavailable command or a command that didn't register one will return an error.
 
 ## Spawning
 A plugin allowing you to spawn blobs.  
