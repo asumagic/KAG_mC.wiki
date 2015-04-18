@@ -19,10 +19,10 @@ Spawns water.
 BURN BABE.
 
 #### coins
-Gives coins to the player. By default, it's 100, but you can specify an amount using !coins [amount]. (!coins 297)
+Gives coins to the player. By default, it's 100, but you can specify an amount using !coins [amount]. _(!coins 297)_
 
 #### team
-Just changes your team, as the original one. Syntax : !team [team]. (!team 3)
+Just changes your team, as the original one. Syntax : !team [team]. _(!team 3)_
 
 ## moarCommands core
 Those are the main moarCommands commands, allowing you to get a list of commands, infos, and more.
@@ -43,7 +43,7 @@ It replaces the deprecated ![blobname] and also allows you doing some useful stu
 #### s
 Spawning a blob as normally is easy : !s [blobname].  
 But it allows you using more features. Possible syntaxes :  
-!s [blobname]  _(!s bomb)_  
+!s [blobname]  _(!s bomb)_ 
 !s [blobname] [team]  _(!s bomb -1)_  
 !s [blobname] [team] [position_x] [position_y]  _(!s bomb -1 64 64)_  
 !s [blobname] [team] [position_x] [position_y] <scripts to include> _(!s archer 64 256 FakeRolling Wooden keg)_  
@@ -53,5 +53,37 @@ A load of various commands.
 
 #### tod
 Allows you to set the time of day. There are two different syntaxes :  
-!tod [time]h (!tod 3h)  
-!tod [time] (!tod 0.1)
+!tod [time]h  _(!tod 3h)_ - This will set the time to 3:00 AM.  
+!tod [time]  _(!tod 0.1)_ - This will set the time to 0.1 (ranged from 0.0 to 1.0), i.e. ~3:00 AM
+
+## moarEdit
+moarEdit is a powerful and easy to use command-based ingame map editor. It features advanced brushes and similar features.
+
+#### me
+Prints a short tutorial on using. This wiki is more complete, though.
+
+#### blockhelp
+Prints a list of non-blob blocks you can set to the brush or to !setblock.
+
+#### picturebrushhelp
+Broken at the time, but will allow you to print a list of picture brushes (see below).
+
+#### setblock
+Sets a block at the choosen position. There are two different syntaxes :  
+!setblock [block]  _(!setblock ground)_ - This will spawn dirt at the mouse position.  
+!setblock [block] [positionx] [positiony] _(!setblock ground 64 64)_ - This will spawn dirt at 64;64 (Pixel positions, not tilemap position!)
+
+#### brush
+Turns on the brush. (And more later)
+
+#### bsize
+Sets the brush size (0-10). Does not applies to pixel brush.
+
+#### btype
+Switches between available brush types. Available : pixel, circle, square, picture (see below for picture).
+
+#### bpicture
+Brush pictures allows you to make your own brushes following a pattern. There are a few picture brushes available now : brush_cross, brush_grid, brush_hbars, brush_vbars, brush_hit, brush_rhit. Type !bpicture [filename]. _(!bpicture brush_grid)_. Note : Setting the brush size will crop the picture brush around the center.
+
+#### btile
+Chooses a tile to use with the brush. Get a list of tiles using !blockhelp. Syntax : !btile [tile]. _(!btile ground)_
