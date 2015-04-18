@@ -48,7 +48,7 @@ It replaces the deprecated ![blobname] and also allows you doing some useful stu
 #### s
 Spawning a blob as normally is easy : !s [blobname].  
 But it allows you using more features. Possible syntaxes :  
-!s [blobname]  _(!s bomb)_ 
+!s [blobname]  _(!s bomb)_  
 !s [blobname] [team]  _(!s bomb -1)_  
 !s [blobname] [team] [position_x] [position_y]  _(!s bomb -1 64 64)_  
 !s [blobname] [team] [position_x] [position_y] <scripts to include> _(!s archer 64 256 FakeRolling Wooden keg)_  
