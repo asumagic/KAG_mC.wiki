@@ -7,6 +7,8 @@ In order to install moarCommands you simply need to follow the regular mod setup
 
 **There is a current bug which requires you to type _/rcon reload_ in the console. Localhost is not affected.**
 
+Note : This mod will conflict with other ChatCommands.as replacements!
+
 By default no one will be able to use commands but people with the RCON level, i.e. players logging in using _/rcon /login_ or people that got RCON assigned.
 
 If you want to grant your players more access to commands you will require to set up security levels (seclevs) if it wasn't done already.
