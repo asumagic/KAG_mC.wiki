@@ -1,7 +1,6 @@
 Now it's getting serious. Let's use the commands comming out with moarCommands!
 
 ## Legacy overhaul
-***
 Most of the (non-spawning related) commands from the original ChatCommands.as file has been overhauled, in the mean they're way more extensible and/or funnier to use.
 
 ### killme
@@ -24,3 +23,27 @@ Gives coins to the player. By default, it's 100, but you can specify an amount u
 
 ### team
 Just changes your team, as the original one. Syntax : !team [team].
+
+## moarCommands core
+Those are the main moarCommands commands, allowing you to get a list of commands, infos, and more.
+
+### mc
+Shows up a welcome menu, and shows you a few useful commands. Used to check if mC is healthy.
+
+### help
+Shows up a help menu.
+
+### commands
+Will print all the available commands into the chat.
+
+## Spawning
+A plugin allowing you to spawn blobs.  
+It replaces the deprecated ![blobname] and also allows you doing some useful stuff.
+
+### s
+Spawning a blob as normally is easy : !s [blobname].  
+But it allows you using more features. Possible syntaxes :  
+!s [blobname]  _(!s bomb)_  
+!s [blobname] [team]  _(!s bomb -1)_  
+!s [blobname] [team] [position_x] [position_y]  _(!s bomb -1 64 64)_  
+!s [blobname] [team] [position_x] [position_y] <scripts to include> _(!s archer 64 256 FakeRolling Wooden keg)_  
