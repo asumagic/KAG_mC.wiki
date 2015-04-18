@@ -18,13 +18,13 @@ Spawns water.
 #### spawnfire
 BURN BABE.
 
-### coins
+#### coins
 Gives coins to the player. By default, it's 100, but you can specify an amount using !coins [amount]. (!coins 297)
 
 #### team
 Just changes your team, as the original one. Syntax : !team [team]. (!team 3)
 
-### moarCommands core
+## moarCommands core
 Those are the main moarCommands commands, allowing you to get a list of commands, infos, and more.
 
 #### mc
