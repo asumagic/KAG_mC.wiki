@@ -13,7 +13,7 @@ If you want to grant your players more access to commands you will require to se
 
 Current security restrictions :
 
-_(Feature)_ mc_restrict_[blobname] - Prevents the seclev from spawning [blobname] using !s.  
-_(Feature)_ mc_all - Allows the seclev to use all moarCommands commands freely. Don't give this right to anyone.  
-_(Feature)_ mc_cmd_[command] - Allows the seclev to use [command]. Don't put the prefix ('!') behind!  
+* _(Feature)_ mc_restrict_[blobname] - Prevents the seclev from spawning [blobname] using !s.  
+* _(Feature)_ mc_all - Allows the seclev to use all moarCommands commands freely. Don't give this right to anyone.  
+* _(Feature)_ mc_cmd_[command] - Allows the seclev to use [command]. Don't put the prefix ('!') behind!  
 
