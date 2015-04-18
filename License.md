@@ -1,7 +1,9 @@
 _This is the license for moarCommands and all its plugins published in the git repo._
 _It's a quite good license giving you a lot of freedom on using, sharing and modifying; it's also very close to zlib/libpng._
 
-	**The (unofficial) KAG OpenMod license**
+The (unofficial) KAG OpenMod license
+
+***
 
 _Copyright (c) 2015 Zen Laboratories_
 
