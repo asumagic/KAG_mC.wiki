@@ -61,6 +61,16 @@ Allows you to set the time of day. There are two different syntaxes :
 !tod [time]h  _(!tod 3h)_ - This will set the time to 3:00 AM.  
 !tod [time]  _(!tod 0.1)_ - This will set the time to 0.1 (ranged from 0.0 to 1.0), i.e. ~3:00 AM
 
+#### tame
+Tames bison in a predefined (or not) radius.  
+!tame - This will tame bisons in a radius of 128 pixels.  
+!tame [radius] _(!tame 376.426)_ - This will tame bisons in a radius of 376.426 pixels.
+
+#### matchstate
+Sets the current match state. Syntax :  
+!matchstate [state] _(!matchstate gameover)_ - This will set the current match state.  
+Available match states : warmup, gameover, game (default).
+
 ## moarEdit
 moarEdit is a powerful and easy to use command-based ingame map editor. It features advanced brushes and similar features.
 
