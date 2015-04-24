@@ -5,7 +5,7 @@ In order to install moarCommands you simply need to follow the regular mod setup
 3. Add your mod in mods.cfg (located at the root of the KAG folder).  
 4. Run the server.
 
-**There is a current bug which requires you to type _/rcon reload_ in the console. Localhost is not affected.**
+**There is a current bug which requires you to type _/rcon reload_ in the console when starting your server (everytime). Localhost is not affected by the issue at the moment.**
 
 Note : This mod will conflict with other ChatCommands.as replacements!
 
