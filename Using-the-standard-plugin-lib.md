@@ -71,6 +71,11 @@ Sets the current match state. Syntax :
 !matchstate [state] _(!matchstate gameover)_ - This will set the current match state.  
 Available match states : warmup, gameover, game (default).
 
+#### scoreboard
+Sets a scoreboard entry (Actually, it's more about modifying values within the CPlayer class, but it affects the scoreboard). Syntax :  
+!scoreboard [player] [entry] [value]
+Available entries : kill, death, score, ping.
+
 ## moarEdit
 moarEdit is a powerful and easy to use command-based ingame map editor. It features advanced brushes and similar features.
 
