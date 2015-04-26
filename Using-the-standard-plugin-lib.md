@@ -77,7 +77,13 @@ Sets a scoreboard entry (Actually, it's more about modifying values within the C
 Available entries : kill, death, score, ping.
 
 ## moarEdit
-moarEdit is a powerful and easy to use command-based ingame map editor. It features advanced brushes and similar features.
+moarEdit is a powerful and easy to use command-based ingame map editor. It features advanced brushes and similar features, allowing you to do way more things than using a regular ingame map editor.
+
+Features:
+- Brushes (picture brushes, with custom sizes, etc.)  
+- Tile setting  
+- Tile *blob* setting  
+- Dontkillpeopleyoushitter feature (i.e. only kills tile blobs when replacing).
 
 #### me
 Prints a short tutorial on using. This wiki is more complete, though.
