@@ -10,13 +10,13 @@ Nothing is really different from the original ChatCommands.as file. Though, inst
 It now features a super-useful name randomizer, which will spawn the bot with stupid names (i.e. Sandwich, John, Bottybot... Eh, thought you didn't like Henry). But it also allows you to set a custom name to the bot typing !bot [bot name]. (!bot moarCommandsrocks) (It doesn't allow multiple words yet).
 
 #### printblobs
-It's just !debug with a better listing.
+It's just !debug with a better listing. It shows up the result in the server console (and only the server console). It shows the netid of every blob on, their blob name and also their player if one is attached.
 
 #### spawnwater
-Spawns water.
+Spawns water. [Will soon be deprecated]
 
 #### spawnfire
-BURN BABE.
+BURN BABE. [Will soon be deprecated]
 
 #### coins
 Gives coins to the player. By default, it's 100, but you can specify an amount using !coins [amount]. _(!coins 297)_
